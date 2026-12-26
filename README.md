@@ -6,10 +6,9 @@ Breaking into offensive & defensive security from a system admin / IT infrastruc
 
 ---
 
-**CEH** · In Progress
-<br>**CSS EFA Bachelor** · SCI 
+**Certified Ethical Hacker (CEH v13)** · In Progress
+<br>**Cyber Security Specialist Professional Bachelor**  (eidg. Fachausweis)
 <br>**Google Cyber Security** 
-<br>**CSP** · SCI 
 <br>**NCSC Switzerland** · acknowledged real-world CTI investigation (Storm-1865, May 2026)
 
 ---
