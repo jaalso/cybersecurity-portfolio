@@ -6,7 +6,7 @@ I publish here my lab-CTFs write-ups.
 <br>**Links:** [Lab portfolio](https://jaalso.github.io/labs/) · [LinkedIn](https://linkedin.com/in/jaalso) · [HackTheBox](https://profile.hackthebox.com/profile/019c9973-b580-718e-adda-fcdc2795deb3) · [TryHackMe](https://tryhackme.com/p/jaalsove) · [CyberDefenders](https://cyberdefenders.org/p/bornia01/)
 
 ---
-<br>**Certified Ethical Hacker (CEH v13)** · In Progress
+**Certified Ethical Hacker (CEH v13)** · In Progress
 <br>**Cyber Security Specialist Professional Bachelor**  (eidg. Fachausweis)
 <br>**Google Cyber Security** 
 <br>**NCSC Switzerland** · acknowledged real-world CTI investigation (Storm-1865, May 2026)
