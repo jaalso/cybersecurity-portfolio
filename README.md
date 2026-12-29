@@ -1,12 +1,12 @@
 # 👾 About me
-Breaking into offensive & defensive security from a system admin / IT infrastructure (banking & enterprise) background. This is where I publish lab write-ups, CTF solutions, and notes, the honest version, with tutorials credited where followed.
+After 8+ of working as sys admin-field support engineer decided to shift my career to cybersecurity. This portfolio is to showcase my work into offensive and defensive security.
+I publish here my lab-CTFs write-ups. 
 
-**📬 Open** to: SOC analyst / blue team / detection, endpoint investigation / incident response.
+**📬 Open** to: SOC analyst / detection, endpoint investigation / incident response /pentest
 <br>**Links:** [Lab portfolio](https://jaalso.github.io/labs/) · [LinkedIn](https://linkedin.com/in/jaalso) · [HackTheBox](https://profile.hackthebox.com/profile/019c9973-b580-718e-adda-fcdc2795deb3) · [TryHackMe](https://tryhackme.com/p/jaalsove) · [CyberDefenders](https://cyberdefenders.org/p/bornia01/)
 
 ---
-
-**Certified Ethical Hacker (CEH v13)** · In Progress
+<br>**Certified Ethical Hacker (CEH v13)** · In Progress
 <br>**Cyber Security Specialist Professional Bachelor**  (eidg. Fachausweis)
 <br>**Google Cyber Security** 
 <br>**NCSC Switzerland** · acknowledged real-world CTI investigation (Storm-1865, May 2026)
